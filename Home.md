@@ -12,6 +12,12 @@ in-game.
 
 ## Commands
 
+- [`!recommend` (`!r`)](#recommend-or-r)
+- [`/np`](#np-and-pp-osu-now-playing-command)
+- [`!pp`](#np-and-pp-osu-now-playing-command)
+- [`!reset`](#reset)
+- [`!help`](#help)
+
 ### `!recommend` (or `!r`)
 
 Recommends a farmy beatmap to play based on your top plays. A number of
