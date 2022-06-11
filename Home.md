@@ -6,8 +6,7 @@ Git repository tied to this wiki.
 
 # Usage
 
-memebot runs on the [goeo_](https://osu.ppy.sh/users/6832107) user on osu! as of 
-the writing of this wiki page. You can use it by private messaging it commands 
+memebot runs on its own account [goeobot](https://osu.ppy.sh/users/24993021). You can use it by private messaging it commands 
 in-game.
 
 ## Commands
